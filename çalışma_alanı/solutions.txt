@@ -1,0 +1,9 @@
+Your code =:=
+[Ex 2.1] Command to create the image aselab =:= docker build -t aselab .
+[Ex 2.2] Command to run the container cbandit based on aselab =:= docker run --name cbandit aselab
+[Ex 2.3] Command to check the log of the lasts 11 line of the container execution =:= docker logs --tail 11 cbandit
+[Ex 3.1] Total number of issue found by Bandit =:= 4
+[Ex 3.2] Number of medium severity issues found by Bandit =:= 2
+[Ex 5.1] Name of endpoint with most failed Locust requests =:= mio
+[Ex 5.2] Name of endpoint with least Locust requests =:= yui
+[Ex 5.3] Name of endpoint with most Locust requests =:= mio
